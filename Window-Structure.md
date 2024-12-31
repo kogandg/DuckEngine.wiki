@@ -1,0 +1,4 @@
+The windows are what get drawn to and displayed on. The rely on GLFW and OpenGL to draw and use ImGui for the gui elements. Currently there are 3 types of windows:
+1. The selection window meant as an introductory window which will allow the user to specify which renderer mode they would like to use and specify the settings. 
+2. The image window which can display and image either from an image file or from an array containing image data for displaying generated images. It has options for resizing and saving the user generated images. 
+3. The offline renderer window which currently displays the rendered image, as it renders, and shows information about the render settings. It also allows the user to save the image, at any point in the rendering process. 
