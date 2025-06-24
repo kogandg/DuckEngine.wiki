@@ -1,0 +1,1 @@
+A basic scene object contains only a name, transformation matrix, and if it is visible. 
