@@ -1,5 +1,7 @@
 Welcome to the DuckRenderer wiki!
 
+[[Integrators|https://github.com/kogandg/DuckRenderer/wiki/Integrators]] - Contains information about the integrators
+
 [[Ray tracing|https://github.com/kogandg/DuckRenderer/wiki/Ray-tracing]] - Contains information about geometry and intersections
 
 [[Scene|https://github.com/kogandg/DuckRenderer/wiki/Scene]] - Contains information about the scene structure, renderable objects, lights, and cameras
