@@ -18,4 +18,12 @@ Updating callbacks:
 Currently there are 3 types of windows:
 1. The selection window meant as an introductory window which will allow the user to specify which renderer mode they would like to use and specify the settings. 
 2. The image window which can display an image either from an image file or from an array containing image data for displaying generated images. It has options for resizing and saving the user generated images.
-3. The offline renderer window which currently displays the rendered image, as it renders, and shows information about the render settings. It also allows the user to save the image, at any point in the rendering process. 
+3. The offline renderer window which currently displays the rendered image as it renders and shows information about the render settings. It also allows the user to save the image, at any point in the rendering process. 
+
+The selection window currently looks like:
+
+<img width="314" alt="image" src="https://github.com/user-attachments/assets/472b63a3-093c-4d5c-a73c-ee9fb4675a9b" />
+
+The offline renderer window currently looks like (paused during rendering):
+
+<img width="427" alt="image" src="https://github.com/user-attachments/assets/09a42841-79ba-49cf-8190-1c762a7a4ff0" />
