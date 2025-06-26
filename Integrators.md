@@ -1,5 +1,14 @@
 Currently only one integrator is added, the raytracing integrator. Next a pathtracing integrator will be added
 
+# Integrator
+The goal of this rendering is to solve the rendering equation:
+
+![image](https://github.com/user-attachments/assets/21f8e796-ee50-4cbd-ac8c-4276297c0325)
+
+![image](https://github.com/user-attachments/assets/6963caeb-31e3-4250-895b-2699fe1952ba)
+
+An integrator is what solves this equation, or rather the integral component in the above equation.
+
 # Raytracing Integrator
 
 This integrator supports recursive raytracing with point and directional lights. 
