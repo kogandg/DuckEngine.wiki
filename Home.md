@@ -2,7 +2,9 @@ Welcome to the DuckRenderer wiki!
 
 This project is still a work in progress, more functionally will be added soon!
 
-[[Integrators|https://github.com/kogandg/DuckRenderer/wiki/Integrators]] - Contains information about the integrators
+[[Goals|https://github.com/kogandg/DuckRenderer/wiki/Goals]]
+
+[[Integrators|https://github.com/kogandg/DuckRenderer/wiki/Integrators]] - Contains information about what integrators are and the available integrators
 
 [[Ray tracing|https://github.com/kogandg/DuckRenderer/wiki/Ray-tracing]] - Contains information about geometry and intersections
 
